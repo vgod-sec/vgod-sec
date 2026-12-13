@@ -1,36 +1,43 @@
-# 👋 Hi, I'm Shivam Singh
+👋 Hi, I'm Shivam Singh
 
- | Offensive Security & Ethical Hacker & Application security 
+Offensive Security | Red Teaming | Web & Network Security
+
+Think like an attacker. Find weaknesses. Build better security.
+
+I'm an aspiring cybersecurity professional passionate about Offensive Security, Ethical Hacking, Red Teaming, and Application Security. I enjoy exploring vulnerabilities, understanding attack techniques, and building practical cybersecurity projects.
+
+🚀 Skills & Expertise
+
+- Red Teaming: Reconnaissance, Enumeration, Attack Methodologies, Exploitation Fundamentals, Privilege Escalation.
+- Web Security: OWASP Top 10, XSS, SQLi, IDOR, SSRF, CSRF, Authentication & Business Logic Flaws.
+- Network Security: Port Scanning, Network Enumeration, MITM, ARP Spoofing, DNS Spoofing, Traffic Analysis.
+- API Security: BOLA, Broken Authentication, API Testing, Security Misconfigurations.
+- Tools: Burp Suite, Nmap, Wireshark, Metasploit, Kali Linux, Linux, Termux.
+- Programming: Python, Bash.
+
+🏆 Hands-on Experience
+
+- 130+ PortSwigger Web Security Academy Labs.
+- 100+ TryHackMe CTF Challenges.
+- 13 TryHackMe Badges.
+- Practical vulnerability testing in authorized environments.
+
+🔥 Projects & Open Source
+
+Building cybersecurity tools, Python scripts, cinematic hacking visualizations, and security awareness demonstrations under Vgod.
+
+Explore my projects: "GitHub Repositories" (https://github.com/vgod-sec?tab=repositories)
+
+🎯 Career Interests
+
+Open to opportunities in Junior Penetration Testing, VAPT, Red Teaming, Application Security, and Cybersecurity Analyst roles.
+
+📬 Connect With Me
+
+- GitHub: https://github.com/vgod-sec
+- LinkedIn: https://www.linkedin.com/in/Shivam-singh11
 
 
-I am passionate about Offensive Security and Ethical Hacking, with a strong focus on real-world exploitation and attacker-mindset security testing.
+Vgod | Ethical Hacking & Cybersecurity
 
-I have hands-on experience in identifying, exploiting, and understanding security vulnerabilities across modern web applications, APIs, cloud environments, and mobile platforms.
-
-## Skills & Experience
-
-- Solved 150+ Capture The Flag CTF challenges on TryHackMe, earning 13 security badges
-- Completed all PortSwigger Web Security Academy labs including advanced and expert-level labs
-- Practical experience in Web, API, Mobile, and Cloud Penetration Testing
-- Strong understanding of OWASP Top 10 vulnerabilities
-- Hands-on with Burp Suite, manual reconnaissance, exploitation techniques, and privilege escalation
-- Focused on logic flaws, edge cases, and security bypass techniques beyond automated scanning
-
-## Open Source & Community Work
-
-- Building custom security tools and scripts
-- Writing detailed CTF solutions and security write-ups
-- Sharing practical knowledge to help the cybersecurity community grow
-
-## GitHub Projects
-
-GitHub Username: vgod-sec  
-Explore my security tools, penetration testing scripts, and CTF write-ups here:  
-https://github.com/vgod-sec
-
-Connect with me on LinkedIn for professional updates, security insights, and career discussions:  
-https://www.linkedin.com/in/Shivam-singh11
-
-
-
-Keywords: Offensive Security, Ethical Hacking, Penetration Testing, Web Security, API Security, Bug Bounty, OWASP, Burp Suite, TryHackMe, PortSwigger
+Break assumptions. Discover vulnerabilities. Strengthen security.
